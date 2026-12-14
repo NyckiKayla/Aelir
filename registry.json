@@ -1,0 +1,25 @@
+{
+  "schema": "aelir-registry/1",
+  "project": "Aelir",
+  "description": "Aelir 项目聚合索引仓：只登记子仓的位置、角色与指针，不在本仓存放源码本体。",
+  "license": "AL-2.6",
+  "modules": [
+    {
+      "id": "stage0",
+      "path": "stage0",
+      "repoSsh": "git@github.com:NyckiKayla/Aelir-Stage0.git",
+      "repoHttp": "https://github.com/NyckiKayla/Aelir-Stage0",
+      "role": "compiler",
+      "title": "一级编译器（S0 手写汇编）",
+      "description": "Aelir 自举起点：x86-64 汇编写的第一级编译器，配运行时与 13 个回归用例；stage1 由它编出后再自我编译。",
+      "layer": 0,
+      "mount": "submodule",
+      "license": "AL-2.6",
+      "pointer": "17f8e55d85276a6b9c3a9e002dcdf77b631a610d9878d047480b1ab578a9407c",
+      "status": "passing",
+      "tests": "13 通过 / 0 失败",
+      "language": "asm",
+      "dependsOn": []
+    }
+  ]
+}
