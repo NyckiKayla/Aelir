@@ -1,0 +1,3 @@
+[submodule "stage0"]
+	path = stage0
+	url = git@github.com:NyckiKayla/Aelir-Stage0.git
